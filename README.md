@@ -1,60 +1,15 @@
-<div align="center">
-
 # Sentiment Analyzer
 
-Text sentiment analysis project for classifying emotional tone.
+Flask web app that classifies text sentiment using support vector machine and Naive Bayes models.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+[Open the project](https://sentimental-analyser.vercel.app)
 
-[Repository](https://github.com/theadhithyankr/sentiment-analyzer)
+The Flask interface runs both Naive Bayes and SVM against the same input, then displays their classifications and processing times. The bundled models recognize negative, mixed, neutral, and positive text.
 
-</div>
+## Run locally
 
-## Overview
+Use the Python environment that matches the saved scikit-learn models. The app imports Flask and joblib and loads the classifiers from `models/`. Start it with `python app.py`.
 
-Sentiment Analyzer is a natural language processing project in the TheAdhithyanKR/sentiment-analyzer repository. Sentiment analysis web app using SVM, Naive Bayes, Flask, HTML, CSS, and JavaScript.
+## License
 
-The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The commands below are based on the build files present in the repository.
-
-## Key Features
-
-- Text input flow for sentiment classification
-- NLP-oriented project setup with Python dependencies
-- Small, focused codebase for experimenting with classifiers
-- Useful baseline for model-backed text analysis demos
-
-## Tech Stack
-
-- Python
-
-## Project Structure
-
-```text
-.
-|-- app.py
-|-- LICENSE
-|-- models/nb_model.pkl
-|-- models/svm_model.pkl
-|-- models/vectorizer.pkl
-|-- README.md
-|-- static/style.css
-|-- templates/index.html
-```
-
-## Setup
-
-```bash
-Review the source files in this repository and run them with the matching local toolchain.
-```
-
-## What This Project Demonstrates
-
-- Ability to turn a focused product idea into a working codebase
-- Practical use of the repository's chosen framework and tooling
-- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
-- Project-specific implementation around natural language processing
-
-## Links
-
-- Repository: [https://github.com/theadhithyankr/sentiment-analyzer](https://github.com/theadhithyankr/sentiment-analyzer)
-- Live demo: [https://sentimental-analyser.vercel.app](https://sentimental-analyser.vercel.app)
+See [LICENSE](LICENSE).
