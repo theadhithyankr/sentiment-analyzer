@@ -2,8 +2,6 @@
 
 Flask web app that classifies text sentiment using support vector machine and Naive Bayes models.
 
-[Open the project](https://sentimental-analyser.vercel.app)
-
 The Flask interface runs both Naive Bayes and SVM against the same input, then displays their classifications and processing times. The bundled models recognize negative, mixed, neutral, and positive text.
 
 ## Run locally
